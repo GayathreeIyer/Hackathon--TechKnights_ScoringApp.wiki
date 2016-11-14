@@ -89,9 +89,9 @@
 
 ##Update Scores of a Team
 
-[Update Scores](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/TeamDisqualified.PNG)
+[Update Scores](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/UpdateTeam.PNG)
 
-![](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/TeamDisqualified.PNG)
+![](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/UpdateTeam.PNG)
 
 *******************
 
