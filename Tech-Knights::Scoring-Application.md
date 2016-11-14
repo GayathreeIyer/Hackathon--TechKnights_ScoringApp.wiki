@@ -105,9 +105,9 @@
 
 ##Final Result using Google Chart API- Bar Chart.
 
-[Final Result](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/ScoresUpdated.PNG)
+[Final Scores](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/FinalScores.png)
 
-![](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/ScoresUpdated.PNG)
+![](https://github.com/GayathreeIyer/Hackathon--TechKnights_ScoringApp/blob/master/Documentation/Screenshots/FinalScores.png)
 
 ***************************
 
